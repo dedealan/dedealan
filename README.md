@@ -24,11 +24,11 @@ Produk komersial yang saya rancang dan kembangkan. Kode sumbernya privat — mil
 
 | Produk | Ringkasan | Stack |
 | :--- | :--- | :--- |
-| **SIMADU**<br>![Private](https://img.shields.io/badge/Private-30363d?style=flat-square) | ERP produsen burayot: master produk dan outlet, pembelian dengan approval berjenjang, inventori multi-gudang (batch/FEFO), produksi, kasir mobile, keuangan (jurnal dan chart of accounts), serta HR dan payroll. | `Laravel 13` `Angular 22` `PostgreSQL` |
+| **Enterprise ERP & POS**<br>![Private](https://img.shields.io/badge/Private-30363d?style=flat-square) | ERP produksi dan ritel: master produk dan outlet, pembelian dengan approval berjenjang, inventori multi-gudang (batch/FEFO), produksi, kasir mobile, keuangan (jurnal dan chart of accounts), serta HR dan payroll. | `Laravel 13` `Angular 22` `PostgreSQL` |
 | **PintuKos**<br>![Private](https://img.shields.io/badge/Private-30363d?style=flat-square) | SaaS manajemen kos multi-tenant: properti, kamar, penghuni, kontrak sewa, tagihan dan pembayaran, deposit, meteran listrik, tiket kerusakan dengan vendor, laporan keuangan (PDF/Excel), RBAC per organisasi, PWA. | `Go` `Goravel` `React` `Inertia` `PostgreSQL` |
 | **PosNote**<br>![Private](https://img.shields.io/badge/Private-30363d?style=flat-square) | POS dan inventori multi-toko: kasir, shift, kategori, supplier, pembelian, stok per toko, kontainer yang bisa dikembalikan, paket langganan, dan audit log. | `Go` `Goravel` `React` `Inertia` `PostgreSQL` |
 | **Konveera**<br>![Private](https://img.shields.io/badge/Private-30363d?style=flat-square) | Manajemen produksi konveksi: SPK, workshop dan penjahit, perhitungan HPP, pemakaian bahan, reject, kasbon, dan keuangan. | `Go` `Goravel` `React` `PostgreSQL` |
-| **Catalogin**<br>![Private](https://img.shields.io/badge/Private-30363d?style=flat-square) | Platform toko online: katalog, keranjang, checkout tamu, voucher bertarget, COD, ongkir multi-kurir lewat Mengantar, pelacakan pesanan, dan feed SEO (Google Shopping, sitemap, llms.txt). Basis yang sama dipakai untuk Itsalia dan Hamaru. | `Laravel 13` `React 19` `Tailwind 4` `PostgreSQL` |
+| **Catalogin**<br>![Private](https://img.shields.io/badge/Private-30363d?style=flat-square) | Platform toko online: katalog, keranjang, checkout tamu, voucher bertarget, COD, ongkir multi-kurir lewat Mengantar, pelacakan pesanan, dan feed SEO (Google Shopping, sitemap, llms.txt). Basis yang sama juga dipakai beberapa klien lain. | `Laravel 13` `React 19` `Tailwind 4` `PostgreSQL` |
 | **Rekapin**<br>![Private](https://img.shields.io/badge/Private-30363d?style=flat-square) | Back-office penjualan online: order masuk dari grup Telegram, monitoring pengiriman lintas ekspedisi (JNE, SiCepat, SPX, Ninja, SAP, dan lainnya), laporan iklan, pemetaan SKU, jurnal dan chart of accounts, serta asisten AI. | `Laravel 10` `PostgreSQL` `Telegram Bot API` |
 
 ## Tampilan
@@ -39,8 +39,8 @@ Produk komersial yang saya rancang dan kembangkan. Kode sumbernya privat — mil
     <td width="50%" align="center"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/catalogin.webp" alt="Storefront Catalogin: koleksi pakaian dengan harga per item"><br><sub><b>Catalogin</b> — storefront</sub></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/simadu-erp.webp" alt="Dashboard ERP SIMADU: ringkasan penjualan, stok, dan keuangan Burayot SIMADU"><br><sub><b>SIMADU</b> — dashboard ERP</sub></td>
-    <td width="50%" align="center"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/hamaru.webp" alt="Storefront Hamaru: lookbook Fall '26 Winter dengan katalog produk dan harga"><br><sub><b>Hamaru</b> — storefront toko online</sub></td>
+    <td width="50%" align="center"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/erp-dashboard.webp" alt="Dashboard ERP & POS: ringkasan penjualan, stok, dan keuangan"><br><sub><b>Enterprise ERP &amp; POS</b> — dashboard ERP</sub></td>
+    <td width="50%" align="center"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/online-shop.webp" alt="Storefront toko online: lookbook Fall '26 Winter dengan katalog produk dan harga"><br><sub><b>E-Commerce Storefront</b> — storefront toko online</sub></td>
   </tr>
 </table>
 
@@ -54,7 +54,6 @@ Produk komersial yang saya rancang dan kembangkan. Kode sumbernya privat — mil
 
 ## Aplikasi live
 
-- [Burayot SIMADU](https://simadu.temporer.web.id) — company profile dan CMS
 - [Produk Catalog](https://produkcatalog.web.app) — katalog produk, Angular
 - [Beli Onlen](https://belionlen.web.app) — e-commerce, Angular
 - [DevPro Jabar](https://devprojabar.web.app) — laporan aktivitas lapangan, Angular
