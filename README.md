@@ -24,7 +24,7 @@ Produk komersial yang saya rancang dan kembangkan. Kode sumbernya privat — mil
 
 | Produk | Ringkasan | Stack |
 | :--- | :--- | :--- |
-| **SIMADU**<br>![Private](https://img.shields.io/badge/Private-30363d?style=flat-square) | ERP produsen burayot: master produk dan outlet, pembelian, inventori multi-gudang, produksi, kasir mobile, keuangan (jurnal dan chart of accounts), HR, plus company profile dan CMS. | `Laravel 13` `Angular 22` `PostgreSQL` |
+| **SIMADU**<br>![Private](https://img.shields.io/badge/Private-30363d?style=flat-square) | ERP produsen burayot: master produk dan outlet, pembelian dengan approval berjenjang, inventori multi-gudang (batch/FEFO), produksi, kasir mobile, keuangan (jurnal dan chart of accounts), serta HR dan payroll. | `Laravel 13` `Angular 22` `PostgreSQL` |
 | **PintuKos**<br>![Private](https://img.shields.io/badge/Private-30363d?style=flat-square) | SaaS manajemen kos multi-tenant: properti, kamar, penghuni, kontrak sewa, tagihan dan pembayaran, deposit, meteran listrik, tiket kerusakan dengan vendor, laporan keuangan (PDF/Excel), RBAC per organisasi, PWA. | `Go` `Goravel` `React` `Inertia` `PostgreSQL` |
 | **PosNote**<br>![Private](https://img.shields.io/badge/Private-30363d?style=flat-square) | POS dan inventori multi-toko: kasir, shift, kategori, supplier, pembelian, stok per toko, kontainer yang bisa dikembalikan, paket langganan, dan audit log. | `Go` `Goravel` `React` `Inertia` `PostgreSQL` |
 | **Konveera**<br>![Private](https://img.shields.io/badge/Private-30363d?style=flat-square) | Manajemen produksi konveksi: SPK, workshop dan penjahit, perhitungan HPP, pemakaian bahan, reject, kasbon, dan keuangan. | `Go` `Goravel` `React` `PostgreSQL` |
@@ -35,9 +35,12 @@ Produk komersial yang saya rancang dan kembangkan. Kode sumbernya privat — mil
 
 <table>
   <tr>
-    <td width="33%" align="center"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/pintukos.webp" alt="Dashboard PintuKos: properti aktif, tagihan, kas bulan berjalan, dan laporan keuangan"><br><sub><b>PintuKos</b> — dashboard operasional</sub></td>
-    <td width="33%" align="center"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/catalogin.webp" alt="Storefront Catalogin: koleksi pakaian dengan harga per item"><br><sub><b>Catalogin</b> — storefront</sub></td>
-    <td width="33%" align="center"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/simadu.webp" alt="Situs perusahaan Burayot SIMADU di Garut"><br><sub><b>SIMADU</b> — company profile</sub></td>
+    <td width="50%" align="center"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/pintukos.webp" alt="Dashboard PintuKos: properti aktif, tagihan, kas bulan berjalan, dan laporan keuangan"><br><sub><b>PintuKos</b> — dashboard operasional</sub></td>
+    <td width="50%" align="center"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/catalogin.webp" alt="Storefront Catalogin: koleksi pakaian dengan harga per item"><br><sub><b>Catalogin</b> — storefront</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/simadu-erp.webp" alt="Dashboard ERP SIMADU: ringkasan penjualan, stok, dan keuangan Burayot SIMADU"><br><sub><b>SIMADU</b> — dashboard ERP</sub></td>
+    <td width="50%" align="center"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/hamaru.webp" alt="Storefront Hamaru: lookbook Fall '26 Winter dengan katalog produk dan harga"><br><sub><b>Hamaru</b> — storefront toko online</sub></td>
   </tr>
 </table>
 
