@@ -35,12 +35,9 @@ Produk komersial yang saya rancang dan kembangkan. Kode sumbernya privat — mil
 
 <table>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/pintukos.webp" alt="Dashboard PintuKos: properti aktif, tagihan, kas bulan berjalan, dan laporan keuangan"><br><sub><b>PintuKos</b> — dashboard operasional</sub></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/catalogin.webp" alt="Storefront Catalogin: koleksi pakaian dengan harga per item"><br><sub><b>Catalogin</b> — storefront</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/simadu.webp" alt="Situs perusahaan Burayot SIMADU di Garut"><br><sub><b>SIMADU</b> — company profile</sub></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/bang-story.webp" alt="Editor timeline Bang Story: pratinjau, klip, caption, narasi, dan musik"><br><sub><b>Bang Story</b> — editor timeline</sub></td>
+    <td width="33%" align="center"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/pintukos.webp" alt="Dashboard PintuKos: properti aktif, tagihan, kas bulan berjalan, dan laporan keuangan"><br><sub><b>PintuKos</b> — dashboard operasional</sub></td>
+    <td width="33%" align="center"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/catalogin.webp" alt="Storefront Catalogin: koleksi pakaian dengan harga per item"><br><sub><b>Catalogin</b> — storefront</sub></td>
+    <td width="33%" align="center"><img src="https://raw.githubusercontent.com/dedealan/dedealan/main/assets/screenshots/simadu.webp" alt="Situs perusahaan Burayot SIMADU di Garut"><br><sub><b>SIMADU</b> — company profile</sub></td>
   </tr>
 </table>
 
@@ -48,10 +45,9 @@ Produk komersial yang saya rancang dan kembangkan. Kode sumbernya privat — mil
 
 | Proyek | Ringkasan | Stack |
 | :--- | :--- | :--- |
+| **[GASF](https://github.com/dedealan/GASF)**<br>![Public](https://img.shields.io/badge/Public-1f6feb?style=flat-square) | Framework backend untuk Google Apps Script: routing GET/POST, autentikasi JWT, dan database spreadsheet. | `JavaScript` `Apps Script` |
+| **[BlidiToko](https://github.com/dedealan/bliditoko)**<br>![Public](https://img.shields.io/badge/Public-1f6feb?style=flat-square) | Aplikasi e-commerce Angular 11 dengan antarmuka Bulma, backend Google Apps Script, dan database Spreadsheet. | `TypeScript` `Angular` `Bulma` `Apps Script` |
 | **[KlipLink](https://github.com/dedealan/kliplink)**<br>![Public](https://img.shields.io/badge/Public-1f6feb?style=flat-square) | Pemendek tautan serverless di Cloudflare Workers dan D1: dasbor admin, statistik klik asinkron, kode QR, dan deploy satu klik. | `TypeScript` `Cloudflare Workers` `D1` |
-| **[Bang Story](https://github.com/dedealan/pendongeng)**<br>![Public](https://img.shields.io/badge/Public-1f6feb?style=flat-square) | Aplikasi desktop yang mengubah ide cerita menjadi video: naskah dan storyboard AI, gambar dan video dari Higgsfield, narasi TTS, editor timeline, ekspor MP4. Kunci API sendiri, semua berkas tersimpan di komputer pengguna. | `Electron` `React` `TypeScript` |
-| **[GASF](https://github.com/dedealan/GASF)**<br>![Public](https://img.shields.io/badge/Public-1f6feb?style=flat-square) | Framework backend untuk Google Apps Script: routing, autentikasi JWT, dan database spreadsheet. | `JavaScript` `Apps Script` |
-| **[Angkot Cari](https://github.com/dedealan/angkot-cari)**<br>![Public](https://img.shields.io/badge/Public-1f6feb?style=flat-square) | Pencarian jadwal dan data angkutan kota, dengan autentikasi dan panel admin. | `Laravel` `Tailwind CSS` `SQLite` |
 
 ## Aplikasi live
 
